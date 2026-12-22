@@ -1,0 +1,6 @@
+experience,ajouts
+enriched,"Age_mid,Is_professional,Is_relay,Age_absent,Division_incertaine"
+advanced/squared,"Age_mid,Is_professional,Is_relay,Age_absent,Division_incertaine,Age_squared"
+advanced/frequency,"Age_mid,Is_professional,Is_relay,Age_absent,Division_incertaine,Country_frequency,Division_frequency"
+advanced/interactions,"Age_mid,Is_professional,Is_relay,Age_absent,Division_incertaine,Gender_Age,Country_Division,Gender_Professional"
+advanced/combined,"Age_mid,Is_professional,Is_relay,Age_absent,Division_incertaine,Age_squared,Country_frequency,Division_frequency,Gender_Age,Country_Division,Gender_Professional"

@@ -1,0 +1,16 @@
+# TriPredict V2 à V4 — environnement séparé sous Python 3.12 (3.12.16 vérifié).
+# Calcul numérique, fichiers et matrices creuses de la famille A.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+
+# Conserver la pile locale de préparation et de sérialisation pour les nouveaux modèles.
+scikit-learn==1.10.0
+joblib==1.6.0
+# Version commune au guide d'inférence, pour les expériences de boosting.
+xgboost==3.5.0
+
+# Reprendre les outils de visualisation et le noyau des notebooks locaux.
+matplotlib==3.11.2
+seaborn==0.13.2
+ipykernel==7.4.0

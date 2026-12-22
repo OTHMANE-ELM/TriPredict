@@ -1,0 +1,8 @@
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.parquet
+*.zip
+*.gz
+predictions/
