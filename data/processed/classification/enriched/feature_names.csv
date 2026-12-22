@@ -1,0 +1,633 @@
+feature
+Country_- Select C
+Country_---
+Country_-Redacted-
+Country_1
+Country_A
+Country_AE
+Country_AL
+Country_AMS
+Country_AR
+Country_ARIZO
+Country_ARU
+Country_ASA
+Country_AT
+Country_AU
+Country_AUT (Austria)
+Country_AZ
+Country_Afghanistan
+Country_Albania
+Country_Alemania
+Country_Algeria
+Country_American Samoa
+Country_Andorra
+Country_Angola
+Country_Anguilla
+Country_Antarctica
+Country_Antigua and Barbuda
+Country_Argentina
+Country_Argentinia
+Country_Armenia
+Country_Aruba
+Country_Australia
+Country_Austria
+Country_Azerbaijan
+Country_B
+Country_B?LGICA
+Country_BAN
+Country_BAR
+Country_BARCELONA
+Country_BAVA
+Country_BE
+Country_BEL (Belgium)
+Country_BIB
+Country_BL
+Country_BOLZANO
+Country_BRD
+Country_BRI
+Country_BRU
+Country_BRZ
+Country_BUEN
+Country_BUR
+Country_Bahamas
+Country_Bahrain
+Country_Bangladesh
+Country_Barbados
+Country_Bavaria
+Country_Belarus
+Country_Belgien
+Country_Belgium
+Country_Belize
+Country_Bermuda
+Country_Bolivia
+Country_Bosnia and Herzegovina
+Country_Botswana
+Country_Brasilien
+Country_Brazil
+Country_British Indian Ocean Territory
+Country_British Virgin Islands
+Country_Brunei Darussalam
+Country_Bulgaria
+Country_Burkina Faso
+Country_Burundi
+Country_CA
+Country_CALELLA
+Country_CAM
+Country_CDN
+Country_CDPHP
+Country_CGO
+Country_CO
+Country_COR
+Country_CZK
+Country_CZR
+Country_Cambodia
+Country_Cameroon
+Country_Canada
+Country_Cape Verde
+Country_Cayman Islands
+Country_Central African Republic
+Country_Chad
+Country_Channel Islands
+Country_Chile
+Country_China
+Country_Christmas Island
+Country_Cocos (Keeling) Islands
+Country_Colombia
+Country_Congo
+Country_Cook Islands
+Country_Costa Rica
+Country_Cote D'Ivoire
+Country_Croatia
+Country_Cuba
+Country_Curacao
+Country_Curaçao
+Country_Cyprus
+Country_Czech Republic
+Country_Czechia
+Country_Czechoslovakia
+Country_Côte d'Ivoire
+Country_D
+Country_DAN
+Country_DC
+Country_DEMARK
+Country_DETRO
+Country_DUBAI
+Country_Democratic Republic of the Congo
+Country_Denmark
+Country_Deutschland
+Country_Dinamarca
+Country_Djibouti
+Country_Dominica
+Country_Dominican Republic
+Country_Dorset
+Country_E
+Country_EAST
+Country_ECDR
+Country_ELS
+Country_EMI. ARABES
+Country_EMIRATES
+Country_ENG
+Country_ES
+Country_ESPA?A
+Country_Ecuador
+Country_Egypt
+Country_El Salvador
+Country_Enlgand
+Country_Equatorial Guinea
+Country_Eritrea
+Country_Eslovenia
+Country_Estados Unidos
+Country_Estonia
+Country_Eswatini
+Country_Ethiopia
+Country_F
+Country_FIL
+Country_FL
+Country_FOY
+Country_FRA (France)
+Country_FRE
+Country_Falkland Islands (Malvinas)
+Country_Faroe Islands
+Country_Fiji
+Country_Finland
+Country_Finlandia
+Country_France
+Country_Frances
+Country_Francia
+Country_Frankreich
+Country_French Guiana
+Country_French Polynesia
+Country_GAM
+Country_GBR (Great Britain)
+"Country_GBR"""""
+Country_GBS
+Country_GER (Germany)
+Country_GHARGHUR
+Country_GREEN
+Country_GRN
+Country_Gabon
+Country_Gaudeloupe
+Country_Georgia
+Country_Germ
+Country_Germany
+Country_Ghana
+Country_Gibraltar
+Country_Greece
+Country_Greenland
+Country_Grenada
+Country_Griechenland
+Country_Guadeloupe
+Country_Guam
+Country_Guatemala
+Country_Guernsey
+Country_Guinea-Bissau
+Country_Guyana
+Country_H
+Country_HERT
+Country_HK
+Country_HOL
+Country_HR
+Country_Haiti
+Country_Hausbrunn
+Country_Heard Island and McDonald Islands
+Country_Holy See (Vatican City State)
+Country_Honduras
+Country_Hong Kong
+Country_Hongkong
+Country_Hungary
+Country_I
+Country_ICE
+Country_IE
+Country_IL
+Country_ILFOV
+Country_IM
+Country_INTL STATE
+Country_IR
+Country_IT
+Country_ITALIA
+Country_IVB
+Country_Iceland
+Country_India
+Country_Indonesia
+Country_Iran
+Country_Iraq
+Country_Ireland
+Country_Ireland (Republic of)
+Country_Ireland Republic of
+Country_Irland
+Country_Irlanda
+Country_Isle of Man
+Country_Israel
+Country_Italien
+Country_Italy
+Country_J
+Country_JORNA
+Country_JP
+Country_Jamaica
+Country_Japan
+Country_Jeon la nam do
+Country_Jersey
+Country_Jordan
+Country_Jpana
+Country_KIEV
+Country_KIEV REG
+Country_Kagoshima-Ken
+Country_Kanada
+Country_Kazakhstan
+Country_Kenya
+Country_Kiribati
+Country_Korea
+Country_Korea republic of
+Country_Kosovo
+Country_Kuwait
+Country_Kyrgyzstan
+Country_L
+Country_LEB
+Country_LIECHTENSTEI
+Country_LT
+Country_LU
+Country_Lao People's Democratic Republic
+Country_Las Palmas
+Country_Latvia
+Country_Lebanon
+Country_Liechtenstein
+Country_Lithuania
+Country_Luxembourg
+Country_Luxemburg
+Country_M
+Country_MA
+Country_MAL
+Country_MARSHALL ISL
+Country_MGL
+Country_MHL (Marshall Islands)
+Country_MISGAV
+Country_MOR
+Country_MOSCOW
+Country_MOSCOW REGION
+Country_MSH
+Country_MX
+Country_MYA
+Country_Macao
+Country_Macau
+Country_Macedonia
+Country_Madagascar
+Country_Malawi
+Country_Malaysia
+Country_Maldives
+Country_Malta
+Country_Marshall Islands
+Country_Martinique
+Country_Mauritania
+Country_Mauritius
+Country_Mexico
+Country_Micronesia
+Country_Min Hang District
+Country_Moldova
+Country_Monaco
+Country_Mongolia
+Country_Montenegro
+Country_Montserrat
+Country_Morocco
+Country_Mozambique
+Country_Myanmar
+Country_N
+Country_NC
+Country_NED (Netherlands)
+Country_NEP
+Country_NET
+Country_NGR
+Country_NIA
+Country_NIE
+Country_NIR
+Country_NLZ
+Country_NO
+Country_NON
+Country_NORUEGA
+Country_NSW
+Country_NT
+Country_NTH
+Country_NUEVA ZELAND
+Country_NWC
+Country_NWZ
+Country_NZD
+Country_Namibia
+Country_Nederland
+Country_Nepal
+Country_Netherland
+Country_Netherlands
+Country_Netherlands Antilles
+Country_New Caledonia
+Country_New Zealand
+Country_NewCaledonia
+Country_Nicaragua
+Country_Niederlande
+Country_Niger
+Country_Nigeria
+Country_Niue
+Country_Norfolk Island
+Country_Northern Ireland
+Country_Northern Mariana Islands
+Country_Norway
+Country_Norwegen
+Country_Oman
+Country_Other
+Country_P
+Country_PA?SES BAJOS
+Country_PAL
+Country_PHILA
+Country_POLINESIA FR
+Country_PRG
+Country_PRU
+Country_PT
+Country_PUE
+Country_PUEB
+Country_Pakistan
+Country_Palestine
+Country_Palestinian Territory
+"Country_Palestinian Territory, Occupied"
+Country_Panama
+Country_Papua New Guinea
+Country_Paraguay
+Country_Peru
+Country_Philippinen
+Country_Philippines
+Country_Poland
+Country_Polen
+Country_Polonia
+Country_Portugal
+Country_Puerto Rico
+Country_QLD
+Country_QTR
+Country_QU
+Country_Qatar
+Country_R
+Country_R.O.C
+Country_R.O.C Taiwan
+Country_REN
+Country_REP. DE CORE
+Country_REPUBLICA CH
+Country_RN
+Country_RO
+Country_RS
+Country_RU
+Country_RUS (Russia)
+Country_RUSIA
+Country_Rebublic of Korea
+Country_Reino Unido
+Country_Republic of North Macedonia
+Country_Reunion
+Country_Romania
+Country_Russia
+Country_Russian
+Country_Russian Federation
+Country_Rwanda
+Country_RÃ©union
+Country_Réunion
+Country_S
+Country_SAF
+Country_SAL
+Country_SAM
+Country_SATHORN
+Country_SCH
+Country_SCL
+Country_SCO
+Country_SE
+Country_SF CH
+Country_SG
+Country_SI
+Country_SKO
+Country_SLK
+Country_SOL
+Country_SPA
+Country_SPN
+Country_ST. VINCENT
+Country_STUPINO
+Country_SUD
+Country_SUDAFRICA
+Country_SUIZA
+Country_SVERDLOVSKAYA
+Country_SWE (Sweden)
+Country_SWIT
+Country_SYRAC
+Country_Saint Barthlemy
+Country_Saint Barthélemy
+"Country_Saint Helena, Ascension and Tristan da Cunha"
+Country_Saint Kitts and Nevi
+Country_Saint Kitts and Nevis
+Country_Saint Lucia
+Country_Saint Martin
+Country_Saint Martin (French part)
+Country_Saint Pierre and Miquelon
+Country_Saint Vincent and the Grenadines
+Country_Saipan
+Country_Samoa
+Country_San Marino
+Country_Saudi Arabia
+Country_Schweden
+Country_Schweiz
+Country_Senegal
+Country_Serbia
+Country_Serbia and Montenegro
+Country_Seychelles
+Country_Sierra Leone
+Country_Singapore
+Country_Singapur
+Country_Slovak Republic
+Country_Slovakia
+Country_Slovenia
+Country_Solomon Islands
+Country_South Africa
+Country_South Georgia and the South Sandwich Islands
+Country_South Korea
+Country_South Sudan
+Country_Spain
+Country_Spain-Sweeden
+Country_Spanien
+Country_Sri Lanka
+Country_St Lucia
+Country_Sudan
+Country_Suecia
+Country_Suriname
+Country_Sussex
+Country_Swaziland
+Country_Sweden
+Country_Switzerland
+Country_Syria
+Country_Syrian Arab Republic
+Country_T
+Country_TA
+Country_TAI
+Country_TAN
+Country_TCH
+Country_TGA
+Country_TRINIDAD & T
+Country_TW
+Country_TX
+Country_Tahiti
+Country_Taiwan
+Country_Taiwan (R.O.C.)
+"Country_Taiwan, Province of China"
+"Country_Tanzania, United Republic of"
+Country_Thailand
+Country_The Czech Republic
+Country_The Netherlands
+Country_The Republic of KOREA
+Country_Tokelau
+Country_Tokyo
+Country_Tonga
+Country_Trinidad and Tobago
+Country_Tschechische Republik
+Country_Tunisia
+Country_Turkey
+Country_Turkmenistan
+Country_Turks and Caicos Islands
+Country_U.K.
+Country_UCRANIA
+Country_UM
+Country_UNI
+Country_UNITED STATE
+Country_URG
+Country_US
+Country_USA (United States)
+"Country_UT"""""
+Country_UY
+Country_Uganda
+Country_Ukraine
+Country_United Arab Emirates
+Country_United Kingdom
+Country_United States
+Country_United States Minor Outlying Islands
+Country_United States Virgin Islands
+Country_Unknown
+Country_Uruguay
+Country_Uzbekistan
+Country_VARESE
+Country_VE
+Country_VEM
+Country_VENTU
+Country_VIC
+Country_VIE
+Country_Vanuatu
+Country_Venezuela
+Country_Vereinigte Staaten
+Country_Vereinigtes K
+Country_Victoria
+Country_Viet Nam
+Country_Vietnam
+Country_Virgin Islands
+"Country_Virgin Islands, U.S."
+Country_WA
+Country_WAL
+Country_WEL
+Country_WEST
+Country_WV
+Country_Wallis and Futuna
+Country_Western Australia
+Country_Western Sahara
+Country_Wisconsin
+Country_YU
+Country_YUG
+Country_Yemen
+Country_ZA
+Country_Zambia
+Country_Zimbabwe
+Country_d Kingdom
+Country_es atlantiques
+Country_frica
+Country_ia
+Country_ingdom
+"Country_land"""
+Country_m
+Country_seoul.korea
+"Country_stralia"""
+Country_Åland Islands
+Gender_Female
+Gender_Male
+Gender_Non renseigné
+Division_ARG
+Division_AUT
+Division_CEO
+Division_CHL
+Division_DEU
+Division_ECU
+Division_ESP
+Division_F
+Division_F18-24
+Division_F25-29
+Division_F30-34
+Division_F35-39
+Division_F40-44
+Division_F44
+Division_F45-49
+Division_F50-54
+Division_F55-59
+Division_F60-64
+Division_F65-69
+Division_F70-74
+Division_F70-99
+Division_F75-79
+Division_F80+
+Division_F80-84
+Division_FFnited St
+Division_FHC
+Division_FODIV
+Division_FPC
+Division_FPC/ID
+Division_FPRO
+Division_FR
+Division_FRELAY
+Division_FST
+Division_FUNKNOWN
+Division_HC
+Division_M
+Division_M18-24
+Division_M25-29
+Division_M30-34
+Division_M35-39
+Division_M40-44
+Division_M45-49
+Division_M50-54
+Division_M55-59
+Division_M60-64
+Division_M65-69
+Division_M70 y +
+Division_M70+
+Division_M70-74
+Division_M70-99
+Division_M75-79
+Division_M80+
+Division_M80-84
+Division_M85+
+Division_M85-89
+Division_M?????
+Division_MAFD
+Division_MEX
+Division_MGUIDE
+Division_MHC
+Division_MHCycl
+Division_MIn Me
+Division_MMHC
+Division_MMPRO
+Division_MODIV
+Division_MPC
+Division_MPC/ID
+Division_MPChal
+Division_MPRO
+Division_MPT5
+Division_MPara
+Division_MRELAY
+Division_MST
+Division_MUNKNOWN
+Division_MVIP
+Division_MXC
+Division_No Age
+Division_Non renseigné
+Division_PC
+Division_RELAY
+Division_SFE
+Division_U35-39
+Age_mid_standardise
+Is_professional
+Is_relay
+Age_absent
+Division_incertaine
